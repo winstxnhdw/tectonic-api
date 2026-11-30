@@ -18,6 +18,6 @@ on:
 
 jobs:
   warm:
-    uses: winstxnhdw/actions/.github/workflows/spaces-warmer.yml@2aaa62adc2e1e8eaa8a595f56fda501a73554d90 # main
+    uses: winstxnhdw/actions/.github/workflows/spaces-warmer.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     with:
       path: /api/health
