@@ -48,7 +48,7 @@ jobs:
 
   push:
     if: github.ref == 'refs/heads/main'
-    uses: winstxnhdw/actions/.github/workflows/docker-push.yml@2aaa62adc2e1e8eaa8a595f56fda501a73554d90 # main
+    uses: winstxnhdw/actions/.github/workflows/docker-push.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     with:
       file: Dockerfile.build
       build-args: |
@@ -60,6 +60,6 @@ jobs:
 
   restart:
     needs: [lint, push]
-    uses: winstxnhdw/actions/.github/workflows/spaces-restart.yml@2aaa62adc2e1e8eaa8a595f56fda501a73554d90 # main
+    uses: winstxnhdw/actions/.github/workflows/spaces-restart.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     secrets:
       token: ${{ secrets.HF_TOKEN }}
